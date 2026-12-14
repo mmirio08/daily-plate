@@ -34,7 +34,7 @@
 
 ## Макет и опубликованная версия
 
-- [Макет DAILY PLATE в Figma]()
+- [Макет DAILY PLATE в Figma](https://www.figma.com/design/OO3ZfdUkpleurrBH5Zit39/DAILY-PLATE-%E2%80%94-Wireframes?node-id=255-3&t=p7rMh7AXO8kSfyEb-1)
 - [Открыть сайт DAILY PLATE](https://mmirio08.github.io/daily-plate/)
 
 ## Сведения об использовании ИИ
