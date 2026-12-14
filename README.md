@@ -35,7 +35,7 @@
 ## Макет и опубликованная версия
 
 - [Макет DAILY PLATE в Figma]()
-- 
+- [Открыть сайт DAILY PLATE](https://mmirio08.github.io/daily-plate/)
 
 ## Сведения об использовании ИИ
 
