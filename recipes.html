@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DAILY PLATE — Рецепты</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/grid.css">
+</head>
+<body>
+  <header class="container menu">
+    <a class="logo" href="index.html">DAILY PLATE</a>
+    <nav class="navigation" aria-label="Навигация">
+      <a class="nav-link" href="index.html">Главная</a>
+      <a class="nav-link current" href="recipes.html">Рецепты</a>
+      <a class="nav-link" href="nutrition.html">О питании</a>
+      <a class="nav-link" href="selection.html">Подбор блюд</a>
+    </nav>
+    <a class="favorites" href="favorites.html">Избранное ♡</a>
+  </header>
+
+  <main class="container catalog">
+    <section class="catalog-intro">
+        <h1>Рецепты на каждый день</h1>
+        <p>Открой для себя простые, вкусные и сбалансированные блюда на любой случай. Выбирай рецепты по настроению — от быстрых завтраков до сытных ужинов. Готовь с удовольствием и находи новые любимые сочетания.</p>
+    </section>
+    <section class="categories">
+        <h2>Категории рецептов</h2>
+        <div class="category-grid">
+            <button type="button" class="category-button current" data-filter="all" aria-pressed="true">Все</button>
+            <button type="button" class="category-button" data-filter="breakfast" aria-pressed="false">Завтраки</button>
+            <button type="button" class="category-button" data-filter="lunch" aria-pressed="false">Обеды</button>
+            <button type="button" class="category-button" data-filter="dinner" aria-pressed="false">Ужины</button>
+            <button type="button" class="category-button" data-filter="snack" aria-pressed="false">Перекусы</button>
+            <button type="button" class="category-button" data-filter="dessert" aria-pressed="false">Десерты</button>
+        </div>
+    </section>
+    <section class="recipes">
+        <h2>Популярные рецепты</h2>
+        <div class="recipe-grid">
+            <a href="recipe.html" class="card card-link" data-category="breakfast">
+                <img src="images/oatmeal.jpg" alt="Овсянка с ягодами">
+                <h3>Овсянка с ягодами</h3>
+                <p>15 мин · 320 ккал</p>
+            </a>
+            <article class="card" data-category="lunch">
+                <img src="images/bowl.jpg" alt="Боул с курицей и киноа">
+                <h3>Боул с курицей и киноа</h3>
+                <p>30 мин · 460 ккал</p>
+            </article>
+            <article class="card" data-category="breakfast snack">
+                <img src="images/toast.jpg" alt="Тост с авокадо и яйцом">
+                <h3>Тост с авокадо и яйцом</h3>
+                <p>10 мин · 285 ккал</p>
+            </article>
+            <article class="card" data-category="breakfast dessert">
+                <img src="images/syrniki.jpg" alt="Сырники с йогуртом">
+                <h3>Сырники с йогуртом</h3>
+                <p>25 мин · 380 ккал</p>
+            </article>
+            <article class="card" data-category="dinner">
+                <img src="images/salmon.jpg" alt="Лосось с овощами">
+                <h3>Лосось с овощами</h3>
+                <p>35 мин · 510 ккал</p>
+            </article>
+            <article class="card" data-category="lunch dinner">
+                <img src="images/salad.jpg" alt="Салат с нутом">
+                <h3>Салат с нутом</h3>
+                <p>20 мин · 340 ккал</p>
+            </article>
+            <article class="card" data-category="breakfast">
+                <img src="images/omelet.jpg" alt="Омлет с овощами">
+                <h3>Омлет с овощами</h3>
+                <p>15 мин · 382 ккал</p>
+            </article>
+            <article class="card" data-category="lunch dinner">
+                <img src="images/turkey.jpg" alt="Тефтели из индейки с булгуром">
+                <h3>Тефтели из индейки с булгуром</h3>
+                <p>35 мин · 420 ккал</p>
+            </article>
+            <article class="card" data-category="lunch dinner">
+                <img src="images/pasta.jpg" alt="Паста с грибами и шпинатом">
+                <h3>Паста с грибами и шпинатом</h3>
+                <p>25 мин · 390 ккал</p>
+            </article>
+            <article class="card" data-category="lunch">
+                <img src="images/soup.jpg" alt="Тыквенный крем-суп">
+                <h3>Тыквенный крем-суп</h3>
+                <p>30 мин · 240 ккал</p>
+            </article>
+            <article class="card" data-category="dinner">
+                <img src="images/sweet-potato.jpg" alt="Батат с нутом">
+                <h3>Батат с нутом</h3>
+                <p>40 мин · 360 ккал</p>
+            </article>
+            <article class="card" data-category="snack lunch">
+                <img src="images/rolls.jpg" alt="Спринг-роллы с курицей">
+                <h3>Спринг-роллы с курицей</h3>
+                <p>20 мин · 310 ккал</p>
+            </article>
+        </div>
+    </section>
+</main>
+
+<footer class="container footer">
+    <div><div class="logo">DAILY PLATE</div><small>© 2026 DAILY PLATE</small></div>
+    <nav class="navigation" aria-label="Навигация">
+      <a class="nav-link" href="index.html">Главная</a>
+      <a class="nav-link current" href="recipes.html">Рецепты</a>
+      <a class="nav-link" href="nutrition.html">О питании</a>
+      <a class="nav-link" href="selection.html">Подбор блюд</a>
+    </nav>
+  </footer>
+  <script src="js/filter.js"></script>
+</body>
+</html>

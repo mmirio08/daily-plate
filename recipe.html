@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAILY PLATE — Овсянка с ягодами</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/bootstrap-style.css">
+</head>
+<body class="recipe-page">
+   
+    <header class="container menu navbar navbar-expand-xl">
+        <a class="logo" href="index.html">DAILY PLATE</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Открыть меню">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <nav class="collapse navbar-collapse" id="menu">
+            <div class="navbar-nav mx-auto gap-3">
+                <a class="nav-link" href="index.html">Главная</a>
+                <a class="nav-link" href="recipes.html">Рецепты</a>
+                <a class="nav-link" href="nutrition.html">О питании</a>
+                <a class="nav-link" href="selection.html">Подбор блюд</a>
+            </div>
+            <a class="favorites" href="favorites.html">Избранное ♡</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        
+        <section class="recipe-section">
+            <h1>Готовим вкусно и просто</h1>
+            <p>Пошаговый рецепт, доступные ингредиенты и всё необходимое для приготовления вкусного и сбалансированного блюда</p>
+        </section>
+
+        
+        <section class="recipe-section row g-2">
+            <div class="col-12 col-lg-6">
+                <img class="dish-photo" src="images/oatmeal.jpg" alt="Овсянка с ягодами">
+            </div>
+            <div class="col-12 col-lg-6">
+                <div class="dish-info h-100 d-flex flex-column justify-content-between align-items-start">
+                    <div>
+                        <h2>Овсянка с ягодами</h2>
+                        <p>Нежная овсяная каша с натуральным йогуртом и свежими ягодами — идеальный вариант для лёгкого и вкусного завтрака. Готовится всего за 15 минут, насыщает энергией и отлично подходит для начала дня.</p>
+                        <p class="dish-caption">15 мин · 320 ккал</p>
+                    </div>
+                    <input type="checkbox" class="btn-check" id="save-recipe">
+                    <label class="btn save-button" for="save-recipe"><span class="save-text">Добавить в избранное</span><span class="saved-text">В избранном ✓</span></label>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="recipe-section">
+            <h2>КБЖУ</h2>
+            <div class="row g-4">
+                <div class="col-12 col-sm-6 col-lg-3 col-xl-2"><div class="nutrient">320 ккал</div></div>
+                <div class="col-12 col-sm-6 col-lg-3 col-xl-2"><div class="nutrient">18 г - белки</div></div>
+                <div class="col-12 col-sm-6 col-lg-3 col-xl-2"><div class="nutrient">9 г - жиры</div></div>
+                <div class="col-12 col-sm-6 col-lg-3 col-xl-2"><div class="nutrient">42 г - углеводы</div></div>
+            </div>
+        </section>
+
+       
+        <section class="recipe-section instructions row g-3">
+            <div class="col-12 col-lg-5">
+                <div class="text-block h-100">
+                    <h3>Ингредиенты</h3>
+                    <ul class="list-unstyled mb-0">
+                        <li>Овсяные хлопья — 40 г</li>
+                        <li>Молоко — 150 мл</li>
+                        <li>Натуральный йогурт — 70 г</li>
+                        <li>Свежие ягоды — 80 г</li>
+                        <li>Мёд — 1 ч. л. (по желанию)</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-12 col-lg-7">
+                <div class="text-block h-100">
+                    <h3>Способ приготовления</h3>
+                    <ol class="mb-0">
+                        <li>Промойте ягоды, отмерьте хлопья и молоко.</li>
+                        <li>Соедините хлопья с молоком и варите на слабом огне 5–7 минут, периодически помешивая.</li>
+                        <li>Переложите готовую кашу в тарелку и добавьте натуральный йогурт.</li>
+                        <li>Выложите сверху свежие ягоды и при желании добавьте немного мёда.</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+      
+        <section class="recipe-section">
+            <h2>Вам также понравится</h2>
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-xl-4">
+                    <article class="card h-100">
+                        <img src="images/syrniki.jpg" alt="Сырники с йогуртом">
+                        <h3>Сырники с йогуртом</h3>
+                        <p>25 мин · 380 ккал</p>
+                    </article>
+                </div>
+                <div class="col-12 col-md-6 col-xl-4">
+                    <article class="card h-100">
+                        <img src="images/omelet.jpg" alt="Омлет с овощами">
+                        <h3>Омлет с овощами</h3>
+                        <p>15 мин · 382 ккал</p>
+                    </article>
+                </div>
+                <div class="col-12 col-md-6 col-xl-4">
+                    <article class="card h-100">
+                        <img src="images/toast.jpg" alt="Тост с авокадо и яйцом">
+                        <h3>Тост с авокадо и яйцом</h3>
+                        <p>10 мин · 285 ккал</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    
+    <footer class="container footer">
+        <div><div class="logo">DAILY PLATE</div><small>© 2026 DAILY PLATE</small></div>
+        <nav class="navigation" aria-label="Навигация в подвале">
+            <a class="nav-link" href="index.html">Главная</a>
+            <a class="nav-link" href="recipes.html">Рецепты</a>
+            <a class="nav-link" href="nutrition.html">О питании</a>
+            <a class="nav-link" href="selection.html">Подбор блюд</a>
+        </nav>
+    </footer>
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

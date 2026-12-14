@@ -1,0 +1,35 @@
+/* 1. Начало */
+.catalog {
+    margin-top: 64px;
+}
+
+/* 2. СЕТКА КАТЕГОРИЙ */
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+    gap: 24px;
+}
+
+.category-grid button {
+    font-family: inherit;
+    color: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+
+.category-grid .current {
+    background-color: #cdd3b0;
+}
+
+/* 3. СЕТКА РЕЦЕПТОВ */
+.recipe-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+    gap: 24px;
+}
+
+/* 4. ФОКУС КНОПОК */
+.category-grid button:focus-visible {
+    outline: 3px solid #788051;
+    outline-offset: 3px;
+}
